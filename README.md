@@ -1,1 +1,5 @@
-# javaai
+1) tento kód jsem teď teď použil: <!DOCTYPE html> <html lang="en"> <head> <script> document.addEventListener('DOMContentLoaded', () => { document.querySelectorAll('.color-change').forEach(function (button) { button.onclick = () => { document.querySelector('#hello').style.color = button.dataset.color; }; }); }); </script> <title>Colors</title> </head> <body> <h1 id="hello">Hello!</h1> <button class="color-change" data-color="red">Red</button> <button class="color-change" data-color="blue">Blue</button> <button class="color-change" data-color="green">Green</button> </body> </html> - Na základě tohoto kódu mi vytvoř webovku na stejné úrovni obtížnosti (myšleno použitých funkcí atd.) podobné této, akorát se nebude týkat měnění barev. odděl mi html, css a js jako samostatné soubory# javaai
+
+2) zkus místo změny textu udělat změnu čísla, které bude odkazovat na exponent čísla v h1, například 2 na x (x=měnitelná hodnota pomocí tlačítek). opět platí, že má být použita stejná obtížnost kódu
+
+3) ano, chci aby to rovnou vypočítávalo i hodnotu + udělej pěknější css, ať to prostě vypadá hezky, ale opět platí, aby to bylo na stejné úrovni obtížnosti, takže nijak extrémně animované pozadí atd..
